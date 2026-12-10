@@ -2,7 +2,7 @@
 
 A streamlined, Monday.com-inspired social media content calendar and board hub — designed in **Figma** and built as a responsive web app for planning, organizing, and managing social campaigns without expensive per-seat SaaS subscriptions.
 
-> **Live Demo:** _Coming soon on GitHub Pages_ (`https://<your-username>.github.io/kue-app/`)
+> **Live Demo:** [Try Kue App live →](https://stefania-teodora-oprea.github.io/kue-app/)
 
 ---
 
